@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Women's Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="shop-frame" aria-label="Sản phẩm dành cho nữ">
+      <header class="shop-header">
+        <h2>WOMEN'S PRODUCTS</h2>
+        <nav class="categories" aria-label="Danh mục sản phẩm">
+          <a href="#">All</a>
+          <a href="#">Clothings</a>
+          <a href="#">Bags</a>
+          <a href="#">Shoes</a>
+          <a href="#">Watches</a>
+          <a href="#">Googles</a>
+        </nav>
+      </header>
+
+      <div class="shop-content">
+        <article class="product-card">
+          <img
+            class="product-image"
+            src="image/women-bag.jpg"
+            alt="Ba lô nữ màu đen"
+            role="button"
+            tabindex="0"
+            aria-haspopup="dialog"
+            aria-label="Phóng to ảnh: Ba lô nữ màu đen"
+          >
+          <h3>Women Bags</h3>
+          <div class="price">
+            <strong>€100.00</strong>
+            <del>€60.00</del>
+          </div>
+          <button type="button">ADD TO CART</button>
+        </article>
+
+        <article class="product-card">
+          <img
+            class="product-image"
+            src="image/women-fashion.jpg"
+            alt="Thời trang nữ"
+            role="button"
+            tabindex="0"
+            aria-haspopup="dialog"
+            aria-label="Phóng to ảnh: Thời trang nữ"
+          >
+          <h3>Google</h3>
+          <div class="price">
+            <strong>€25.00</strong>
+          </div>
+          <button type="button">ADD TO CART</button>
+        </article>
+
+        <aside class="promo-banner">
+          <div class="promo-content">
+            <h2>FOR WOMEN</h2>
+            <a href="#">VIEW ALL</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="image-dialog" aria-label="Ảnh sản phẩm phóng to">
+    <button class="image-dialog-close" type="button" aria-label="Đóng ảnh">×</button>
+    <img class="image-dialog-preview" alt="">
+  </dialog>
+  <script src="dls.js" defer></script>
+</body>
+</html>
