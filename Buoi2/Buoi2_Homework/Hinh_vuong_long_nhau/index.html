@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hinh vuong long nhau</title>
+    <style>
+        .square1 {
+            height: 20px;
+            width: 20px;
+            float: left;
+            border: 1px solid gray;
+            margin-left: 5px;
+            margin-bottom: 5px;
+            background: silver;
+        }
+
+        .square2 {
+            height: 20px;
+            width: 20px;
+            float: left;
+            border: 1px solid gray;
+            margin-left: 5px;
+            margin-bottom: 5px;
+            background: red;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        for (let i = 0; i < 5; i++) {
+            for (let j = 0; j < 10; j++) {
+                if (i % 2 === 0) {
+                    document.write('<div class="square1"></div>');
+                } else {
+                    document.write('<div class="square2"></div>');
+                }
+            }
+
+            document.write('<div style="clear: both"></div>');
+        }
+    </script>
+</body>
+</html>
