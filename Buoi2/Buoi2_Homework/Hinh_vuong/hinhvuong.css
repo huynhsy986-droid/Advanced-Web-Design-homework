@@ -1,7 +1,12 @@
+/* Lớp dùng chung để tạo các hình vuông màu đỏ. */
 .hinhvuong {
+    /* Kích thước cố định 100px x 100px. */
     width: 100px;
     height: 100px;
+    /* Màu nền của mỗi hình vuông. */
     background-color: red;
+    /* Khoảng cách ngoài 10px xung quanh hình. */
     margin: 10px;
+    /* Hiển thị các hình cạnh nhau trên cùng dòng. */
     display: inline-block;
 }
