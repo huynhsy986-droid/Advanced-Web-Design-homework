@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Clothes</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <h1>Clothes</h1>
+
+        <div class="form-row">
+            <label for="pname">Product Name</label>
+            <input type="text" id="pname" placeholder="Nhập tên sản phẩm">
+        </div>
+        <div class="form-row">
+            <label for="qty">Product Quantity</label>
+            <input type="number" id="qty" min="1" step="1" placeholder="Nhập số lượng">
+        </div>
+        <div class="form-row">
+            <label for="price">Product Price</label>
+            <input type="number" id="price" min="0" step="1" placeholder="Nhập đơn giá">
+        </div>
+
+        <button type="button" onclick="add()">Add</button>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Product</th>
+                        <th>Quantity</th>
+                        <th>Price</th>
+                        <th>Sub Total</th>
+                    </tr>
+                </thead>
+                <tbody id="items"></tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="4">Total</td>
+                        <td id="total">0</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </main>
+</body>
+</html>
