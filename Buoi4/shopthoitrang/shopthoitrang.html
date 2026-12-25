@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Thời Trang</title>
+    <link rel="stylesheet" href="./shopthoitrang.css">
+</head>
+<body onload="listProduct()">
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#" aria-label="Trang chủ">
+                <span class="brand-logo">S</span>
+                <span class="brand-name">Shop Style</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Điều hướng chính">
+                <a class="active" href="#">Trang chủ</a>
+                <a href="#men">Nam</a>
+                <a href="#women">Nữ</a>
+                <a href="#news">Tin tức</a>
+            </nav>
+
+            <form class="search-box" id="searchForm">
+                <input id="searchInput" type="search" placeholder="Tìm sản phẩm..." aria-label="Tìm sản phẩm">
+                <button type="submit">Tìm kiếm</button>
+            </form>
+        </div>
+    </header>
+
+    <main>
+        <section class="shop-section">
+            <h1 class="section-title">THỜI TRANG NỮ</h1>
+            <div class="product-grid" id="women"></div>
+        </section>
+
+        <section class="shop-section">
+            <h1 class="section-title">THỜI TRANG NAM</h1>
+            <div class="product-grid" id="men"></div>
+        </section>
+    </main>
+
+    <footer id="news">
+        <p>SHOP STYLE <span>© 2026</span></p>
+    </footer>
+
+    <script src="./shopthoitrang.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity 1 - Fashion Store</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <h1>New Product</h1>
+    <hr>
+    <div class="section">
+        <form id="frm">
+            <p>
+                <label>
+                    <span>Product Name</span>
+                    <input type="text" name="pname" id="pname" required>
+                </label>
+            </p>
+            <p>
+                <label>
+                    <span>Product Quantity</span>
+                    <input type="number" name="qty" id="qty" min="1" step="1" required>
+                </label>
+            </p>
+            <p>
+                <label>
+                    <span>Product Price</span>
+                    <input type="number" name="pri" id="pri" min="0" step="0.01" required>
+                </label>
+            </p>
+            <p class="actions">
+                <button type="button" onclick="add()">Add</button>
+                <button type="reset">Cancel</button>
+            </p>
+        </form>
+
+        <table id="tb">
+            <thead id="thead">
+                <tr>
+                    <th>No</th>
+                    <th>Name</th>
+                    <th>Quantity</th>
+                    <th>Price</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+            <tfoot>
+                <tr>
+                    <th scope="row" colspan="4">Total</th>
+                    <td id="total">0</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+</body>
+
+</html>
